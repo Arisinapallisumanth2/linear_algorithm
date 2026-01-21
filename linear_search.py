@@ -6,5 +6,8 @@ def linear_search(arr,target):
         if arr[i] == target:
             return True
     return False
+
+
+
         
 print(linear_search(arr,target))
